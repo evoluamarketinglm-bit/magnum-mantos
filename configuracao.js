@@ -1030,12 +1030,12 @@ const configuracao = {
           "link": "https://photos.app.goo.gl/3XpB6Mqr9HYFJzvt6"
         },
         {
-          "nome": "AL-NASSR",
+          "nome": "Al-Nassr",
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/al-nassr.png",
           "link": "https://photos.google.com/share/AF1QipNitLhPsGyMLzfAQqO4zOG_A9faeXW6DeVqN5cniOWPnPk---6DqdYjm3k9yhZWHg?key=bzEtVnFpdlVBX3FiMFF1bjJRUjlNS1FYaVlEMTZn"
         },
         {
-          "nome": "AL-HILAL",
+          "nome": "Al-Hilal",
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/al-hilal.png",
           "link": "https://photos.google.com/share/AF1QipPYpDfgdyGjbIGrYcfiTao4r-f5R0cjuSb2HyskpqcwrqAI4DntCorGJ-yT73lCNg?key=dWJUZXZDMXFTVWdBVFNxc2lmdVgtUkprZnhMalZn"
         }
