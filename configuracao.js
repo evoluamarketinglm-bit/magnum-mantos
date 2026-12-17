@@ -9,9 +9,134 @@ const configuracao = {
   },
   "ligas": [
     {
+      "id": "liga-02",
+      "nome": "CAMPEONATO BRASILEIRO",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/brasileirao/banner-horizontal-46565160a63615ac88dc84df.webp",
+      "bannerMobile": "",
+      "clubes": [
+        {
+          "nome": "Flamengo",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/flamengo.png",
+          "link": "https://photos.app.goo.gl/oiZtyu1PwfCVsn7q6"
+        },
+        {
+          "nome": "Vasco",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/vasco-da-gama.png",
+          "link": "https://photos.app.goo.gl/tJqMmnn4vfxuugrcA"
+        },
+        {
+          "nome": "Fluminense",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/fluminense.png",
+          "link": "https://photos.app.goo.gl/T9r2gLcKM6S14yTD7"
+        },
+        {
+          "nome": "Botafogo",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/botafogo.png",
+          "link": "https://photos.app.goo.gl/8J9kAcYbanMjfrqt9"
+        },
+        {
+          "nome": "Corinthians",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/corinthians.png",
+          "link": "https://photos.app.goo.gl/qi4u7qS3FYZThN36A"
+        },
+        {
+          "nome": "Palmeiras",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/palmeiras.png",
+          "link": "https://photos.app.goo.gl/wdgcK4QEbBookhcZ7"
+        },
+        {
+          "nome": "São Paulo",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/sao-paulo.png",
+          "link": "https://photos.app.goo.gl/vQajvkYYWgBN1J2bA"
+        },
+        {
+          "nome": "Santos",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/santos-fc.png",
+          "link": "https://photos.app.goo.gl/XZuntrcAvfNrB8XH6"
+        },
+        {
+          "nome": "Grêmio",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/gremio.png",
+          "link": "https://photos.app.goo.gl/VUCVtY8QCaoVDSY8A"
+        },
+        {
+          "nome": "Internacional",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/sc-internacional.png",
+          "link": "https://photos.app.goo.gl/HoDMzFS5xcbi3W6f8"
+        },
+        {
+          "nome": "Cruzeiro",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/cruzeiro.png",
+          "link": "https://photos.app.goo.gl/zMBPwj5XWbk8gPDD7"
+        },
+        {
+          "nome": "Atlético Mineiro",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/atletico-mineiro.png",
+          "link": "https://photos.app.goo.gl/P8DktEs2NEZaHQEm6"
+        },
+        {
+          "nome": "Athletico Paranaense",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/athletico-paranaense.png",
+          "link": "https://photos.app.goo.gl/tRfoyrpQZu4ZyWkS6"
+        },
+        {
+          "nome": "Bahia",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/bahia.png",
+          "link": "https://photos.app.goo.gl/AZxoMpCSyKZecMek7"
+        },
+        {
+          "nome": "Vitória",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/vitoria.png",
+          "link": "https://drive.google.com/drive/folders/12VKhFstz-Sl278J7wphZ6o1zod5z98nd?usp=drive_link"
+        },
+        {
+          "nome": "Fortaleza",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/fortaleza.png",
+          "link": "https://photos.app.goo.gl/zQXf68SJ4hnvCfKw5"
+        },
+        {
+          "nome": "Ceará",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/ceara-sc.png",
+          "link": "https://photos.app.goo.gl/RnfUL9uXZr63w3bz8"
+        },
+        {
+          "nome": "Red Bull Bragantino",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/rb-bragantino.png",
+          "link": "https://photos.app.goo.gl/3wjXAaHZJvUYM2Xh7"
+        },
+        {
+          "nome": "Sport",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/sport-recife.png",
+          "link": "https://photos.google.com/share/AF1QipPjK90uNqRiR6jvOsDxbmo0Vd8AUmbXgmYHhsZQv8gzq4Pn7aJ4A5ro56zTWDqFZg?key=cFk0M3hjdlBXZXRRM05Pd2d3R0dPTjNFa3hSUVVB"
+        },
+        {
+          "nome": "Náutico",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/nautico.png",
+          "link": "https://photos.google.com/share/AF1QipN7ICsZU2tOOJXA_ebmjSgDro9OiQKkoKWjskb3oGDTQLK_vDK8EPasqSHvGsQtsQ?key=SXBHOWNQalMtcUI1c283ZlR2Y1lJOW5BYWhvdVln"
+        },
+        {
+          "nome": "Santa Cruz",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/santa-cruz.png",
+          "link": "https://photos.google.com/share/AF1QipMmxyqNHy-6KjQAlvfru-lZH2rYd12WEWUv2_m23rv3cHVj1eNtID_TPqMAw_PFyg?key=cHlPcTNocXNqRTRHMXhxTTNaVjNacm9UQmd5cXh3"
+        },
+        {
+          "nome": "Remo",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/club-de-remo.png",
+          "link": "https://photos.google.com/share/AF1QipN_cnTG2p46TUYCW-jdcwDdsjpM2pxLihK1XnskIP49hUIt9LJWJx_p7qNrHB7k7Q?key=V2VPUlVyaHpIRDhCcTdlTGx5TjdYaWlTMXBRWkpB"
+        },
+        {
+          "nome": "Paysandu",
+          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/paysandu.png",
+          "link": "https://photos.google.com/share/AF1QipPzQjaoKOY8qXPMVaxUG1LxfKp0zPEZ_EbTCxDo2kunWchBH2I0vPc9arf_EQIG5g?key=TGIydEtHREEzY2FSTHd1S0RlWkpNbUpCaE9FYktR"
+        }
+      ],
+      "menuNome": "Brasileirão",
+      "slug": "brasileirao"
+    },
+    {
       "id": "liga-01",
       "nome": "COPA DO MUNDO - SELEÇÕES",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/01_COPA_DO_MUNDO.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/selecoes/banner-horizontal-2eb7a34422b11f040b9a622a.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -224,135 +349,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/ghana-national-team.png",
           "link": "https://photos.app.goo.gl/DMjncsLU2CzHcfB78"
         }
-      ]
-    },
-    {
-      "id": "liga-02",
-      "nome": "CAMPEONATO BRASILEIRO",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/02_CAMPEONATO_BRASILEIRO.png",
-      "bannerMobile": "",
-      "clubes": [
-        {
-          "nome": "Flamengo",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/flamengo.png",
-          "link": "https://photos.app.goo.gl/oiZtyu1PwfCVsn7q6"
-        },
-        {
-          "nome": "Vasco",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/vasco-da-gama.png",
-          "link": "https://photos.app.goo.gl/tJqMmnn4vfxuugrcA"
-        },
-        {
-          "nome": "Fluminense",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/fluminense.png",
-          "link": "https://photos.app.goo.gl/T9r2gLcKM6S14yTD7"
-        },
-        {
-          "nome": "Botafogo",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/botafogo.png",
-          "link": "https://photos.app.goo.gl/8J9kAcYbanMjfrqt9"
-        },
-        {
-          "nome": "Corinthians",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/corinthians.png",
-          "link": "https://photos.app.goo.gl/qi4u7qS3FYZThN36A"
-        },
-        {
-          "nome": "Palmeiras",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/palmeiras.png",
-          "link": "https://photos.app.goo.gl/wdgcK4QEbBookhcZ7"
-        },
-        {
-          "nome": "São Paulo",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/sao-paulo.png",
-          "link": "https://photos.app.goo.gl/vQajvkYYWgBN1J2bA"
-        },
-        {
-          "nome": "Santos",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/santos-fc.png",
-          "link": "https://photos.app.goo.gl/XZuntrcAvfNrB8XH6"
-        },
-        {
-          "nome": "Grêmio",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/gremio.png",
-          "link": "https://photos.app.goo.gl/VUCVtY8QCaoVDSY8A"
-        },
-        {
-          "nome": "Internacional",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/sc-internacional.png",
-          "link": "https://photos.app.goo.gl/HoDMzFS5xcbi3W6f8"
-        },
-        {
-          "nome": "Cruzeiro",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/cruzeiro.png",
-          "link": "https://photos.app.goo.gl/zMBPwj5XWbk8gPDD7"
-        },
-        {
-          "nome": "Atlético Mineiro",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/atletico-mineiro.png",
-          "link": "https://photos.app.goo.gl/P8DktEs2NEZaHQEm6"
-        },
-        {
-          "nome": "Athletico Paranaense",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/athletico-paranaense.png",
-          "link": "https://photos.app.goo.gl/tRfoyrpQZu4ZyWkS6"
-        },
-        {
-          "nome": "Bahia",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/bahia.png",
-          "link": "https://photos.app.goo.gl/AZxoMpCSyKZecMek7"
-        },
-        {
-          "nome": "Vitória",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/vitoria.png",
-          "link": "https://drive.google.com/drive/folders/12VKhFstz-Sl278J7wphZ6o1zod5z98nd?usp=drive_link"
-        },
-        {
-          "nome": "Fortaleza",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/fortaleza.png",
-          "link": "https://photos.app.goo.gl/zQXf68SJ4hnvCfKw5"
-        },
-        {
-          "nome": "Ceará",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/ceara-sc.png",
-          "link": "https://photos.app.goo.gl/RnfUL9uXZr63w3bz8"
-        },
-        {
-          "nome": "Red Bull Bragantino",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/rb-bragantino.png",
-          "link": "https://photos.app.goo.gl/3wjXAaHZJvUYM2Xh7"
-        },
-        {
-          "nome": "Sport",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/sport-recife.png",
-          "link": "https://photos.google.com/share/AF1QipPjK90uNqRiR6jvOsDxbmo0Vd8AUmbXgmYHhsZQv8gzq4Pn7aJ4A5ro56zTWDqFZg?key=cFk0M3hjdlBXZXRRM05Pd2d3R0dPTjNFa3hSUVVB"
-        },
-        {
-          "nome": "Náutico",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/nautico.png",
-          "link": "https://photos.google.com/share/AF1QipN7ICsZU2tOOJXA_ebmjSgDro9OiQKkoKWjskb3oGDTQLK_vDK8EPasqSHvGsQtsQ?key=SXBHOWNQalMtcUI1c283ZlR2Y1lJOW5BYWhvdVln"
-        },
-        {
-          "nome": "Santa Cruz",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/santa-cruz.png",
-          "link": "https://photos.google.com/share/AF1QipMmxyqNHy-6KjQAlvfru-lZH2rYd12WEWUv2_m23rv3cHVj1eNtID_TPqMAw_PFyg?key=cHlPcTNocXNqRTRHMXhxTTNaVjNacm9UQmd5cXh3"
-        },
-        {
-          "nome": "Remo",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/club-de-remo.png",
-          "link": "https://photos.google.com/share/AF1QipN_cnTG2p46TUYCW-jdcwDdsjpM2pxLihK1XnskIP49hUIt9LJWJx_p7qNrHB7k7Q?key=V2VPUlVyaHpIRDhCcTdlTGx5TjdYaWlTMXBRWkpB"
-        },
-        {
-          "nome": "Paysandu",
-          "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/paysandu.png",
-          "link": "https://photos.google.com/share/AF1QipPzQjaoKOY8qXPMVaxUG1LxfKp0zPEZ_EbTCxDo2kunWchBH2I0vPc9arf_EQIG5g?key=TGIydEtHREEzY2FSTHd1S0RlWkpNbUpCaE9FYktR"
-        }
-      ]
+      ],
+      "menuNome": "Seleções",
+      "slug": "selecoes"
     },
     {
       "id": "liga-03",
       "nome": "CAMPEONATO ESPANHOL - LA LIGA",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/03_CAMPEONATO_ESPANHOL.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/la-liga/banner-horizontal-27fdf6f6d2c9d0d0d81af483.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -410,12 +414,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/celta-vigo.png",
           "link": "https://photos.app.goo.gl/V8tUSc54tJ9YXZ8t6"
         }
-      ]
+      ],
+      "menuNome": "La Liga",
+      "slug": "la-liga"
     },
     {
       "id": "liga-04",
       "nome": "CAMPEONATO INGLÊS - PREMIER LEAGUE",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/04_CAMPEONATO_INGLES.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/premier-league/banner-horizontal-c1fb084be2946d7f0dc8bb71.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -518,12 +524,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/southampton.png",
           "link": "https://photos.google.com/share/AF1QipNJE1oT2i_prw1n09e8bkN946R7Fe-byXAvUDJ6u-OixKCN0tsLfOaP_3Ac51WDSg?key=V0xGMU9BNU9wUUtQcDdDSVlWLUpwN29oSWVzQ1Rn"
         }
-      ]
+      ],
+      "menuNome": "Premier League",
+      "slug": "premier-league"
     },
     {
       "id": "liga-05",
       "nome": "CAMPEONATO ITALIANO - SERIE A",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/05_CAMPEONATO_ITALIANO.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/serie-a/banner-horizontal-618d6f935547e60522f061ec.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -606,12 +614,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/genoa.png",
           "link": ""
         }
-      ]
+      ],
+      "menuNome": "Serie A",
+      "slug": "serie-a"
     },
     {
       "id": "liga-06",
       "nome": "CAMPEONATO ALEMÃO - BUNDESLIGA",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/06_CAMPEONATO_ALEMAO.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/bundesliga/banner-horizontal-3448570784fbccfdc2f82912.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -704,12 +714,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/eintracht-frankfurt.png",
           "link": "https://photos.app.goo.gl/nAzVsibEq6gfmZgc9"
         }
-      ]
+      ],
+      "menuNome": "Bundesliga",
+      "slug": "bundesliga"
     },
     {
       "id": "liga-07",
       "nome": "CAMPEONATO FRANCÊS - LIGUE 1",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/07_CAMPEONATO_FRANCES.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/ligue-1/banner-horizontal-73985d35842c1022968bb4f4.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -767,12 +779,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/stade-rennais.png",
           "link": "https://photos.google.com/share/AF1QipPct-J5qFUMyFDwSMnCFxGIvErkd4TqWXZxLXIAAwWxJvex05EJ3KfIEpR38R55iA?key=TlJ3NXlxblgtUG9hZ1RxZEpXSWhtc1k4V3RXdXd3"
         }
-      ]
+      ],
+      "menuNome": "Ligue 1",
+      "slug": "ligue-1"
     },
     {
       "id": "liga-08",
       "nome": "TIMES DA AMÉRICA",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/08_TIMES_DA_AMERICA.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/times-da-america/banner-horizontal-fce5d221b53ba1f6528e2cd3.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -945,12 +959,14 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/new-york-city-fc.png",
           "link": "https://photos.app.goo.gl/RuDYc1nn3wEJ97EX7"
         }
-      ]
+      ],
+      "menuNome": "Times da América",
+      "slug": "times-da-america"
     },
     {
       "id": "liga-09",
       "nome": "RESTO DO MUNDO",
-      "bannerDesktop": "https://ik.imagekit.io/verlcwgen/09_RESTO_DO_MUNDO.png",
+      "bannerDesktop": "https://ik.imagekit.io/catalogodigital/catalogo-digital/ligas/resto-do-mundo/banner-horizontal-03ecb0b965a140cd7513bd69.webp",
       "bannerMobile": "",
       "clubes": [
         {
@@ -1023,7 +1039,9 @@ const configuracao = {
           "imagem": "https://www.footylogos.com/dls/logo/rgba-v1/al-hilal.png",
           "link": "https://photos.google.com/share/AF1QipPYpDfgdyGjbIGrYcfiTao4r-f5R0cjuSb2HyskpqcwrqAI4DntCorGJ-yT73lCNg?key=dWJUZXZDMXFTVWdBVFNxc2lmdVgtUkprZnhMalZn"
         }
-      ]
+      ],
+      "menuNome": "Resto do Mundo",
+      "slug": "resto-do-mundo"
     }
   ]
 };
