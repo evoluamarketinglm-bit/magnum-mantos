@@ -22,3 +22,8 @@ Os nove banners horizontais vieram do CSV exportado do Supabase. O Brasileirão 
 
 ## V4 — visual de catálogo de varejo
 Cabeçalho compacto, sem introdução visual; banners sem cantos arredondados; grade contínua branca com divisórias finas, sem caixas cinza individuais. Fundo geral preto e detalhes verdes. Mantidos os 189 destinos, menu e pesquisa. Testes locais Chromium nas seis larguras com imagens simuladas; referência visual enviada não estava legível no ambiente e imagens externas não foram conferidas.
+
+## V5 — tema preto e verde
+Grade escura com cards individuais grafite, nomes brancos em caixa alta, divisória verde fina e última linha centralizada, conforme referência visual. Sem siglas ou marcadores de país no menu: nomes completos dos campeonatos. Mantidos 4/6/8 escudos por linha, nove banners FUTSITE, 189 clubes e respectivos links.
+
+Validação V5: Chromium em 320, 375, 390, 430, 768 e 1280 px, sem rolagem horizontal, com menu e pesquisa funcionando e número de colunas conferido; imagens simuladas. Os links externos não foram testados em produção.

@@ -130,7 +130,7 @@ const configuracao = {
           "link": "https://photos.google.com/share/AF1QipPzQjaoKOY8qXPMVaxUG1LxfKp0zPEZ_EbTCxDo2kunWchBH2I0vPc9arf_EQIG5g?key=TGIydEtHREEzY2FSTHd1S0RlWkpNbUpCaE9FYktR"
         }
       ],
-      "menuNome": "Brasileirão",
+      "menuNome": "Campeonato Brasileiro",
       "slug": "brasileirao"
     },
     {
@@ -415,7 +415,7 @@ const configuracao = {
           "link": "https://photos.app.goo.gl/V8tUSc54tJ9YXZ8t6"
         }
       ],
-      "menuNome": "La Liga",
+      "menuNome": "Campeonato Espanhol — La Liga",
       "slug": "la-liga"
     },
     {
@@ -525,7 +525,7 @@ const configuracao = {
           "link": "https://photos.google.com/share/AF1QipNJE1oT2i_prw1n09e8bkN946R7Fe-byXAvUDJ6u-OixKCN0tsLfOaP_3Ac51WDSg?key=V0xGMU9BNU9wUUtQcDdDSVlWLUpwN29oSWVzQ1Rn"
         }
       ],
-      "menuNome": "Premier League",
+      "menuNome": "Campeonato Inglês — Premier League",
       "slug": "premier-league"
     },
     {
@@ -615,7 +615,7 @@ const configuracao = {
           "link": ""
         }
       ],
-      "menuNome": "Serie A",
+      "menuNome": "Campeonato Italiano — Serie A",
       "slug": "serie-a"
     },
     {
@@ -715,7 +715,7 @@ const configuracao = {
           "link": "https://photos.app.goo.gl/nAzVsibEq6gfmZgc9"
         }
       ],
-      "menuNome": "Bundesliga",
+      "menuNome": "Campeonato Alemão — Bundesliga",
       "slug": "bundesliga"
     },
     {
@@ -780,7 +780,7 @@ const configuracao = {
           "link": "https://photos.google.com/share/AF1QipPct-J5qFUMyFDwSMnCFxGIvErkd4TqWXZxLXIAAwWxJvex05EJ3KfIEpR38R55iA?key=TlJ3NXlxblgtUG9hZ1RxZEpXSWhtc1k4V3RXdXd3"
         }
       ],
-      "menuNome": "Ligue 1",
+      "menuNome": "Campeonato Francês — Ligue 1",
       "slug": "ligue-1"
     },
     {
